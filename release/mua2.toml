@@ -41,6 +41,11 @@ input_joycon_sideways_stick = true
 # Button mapping for each player: the Switch buttons that press each Xbox button. Empty = default.
 # Buttons: A B X Y L R ZL ZR PLUS MINUS LSTICK RSTICK UP DOWN LEFT RIGHT SL SR NONE. Example: a = "B, ZR"
 
+# Logs (0.5.0 release): the game writes logs/ next to the NRO (one file per start, 1 to 2 MB each; delete the folder
+# any time). Please send it with a problem report. "off" and false: no logs.
+log_level = "info"
+log_file_writer = true
+
 [input_p1]
 a = ""
 b = ""

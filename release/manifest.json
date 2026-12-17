@@ -3262,28 +3262,28 @@
           }
         ]
       },
-      "variants_sha256": "7b2fbce72fa1438f7b5fb85bd46fba88d7ac2795e22d33e1d5aeac1486ea5565",
+      "variants_sha256": "a3023666a5a98f68620e85569953a3dfff8ada73944a1deeb60990f0321bd93d",
       "files": [
         {
           "path": "pipeline_list.bin",
           "source": "pipeline_list.bin",
           "with_cache": true,
-          "sha256": "ee792e010901d2153a13295d39e4f727881c683c1c82202337ad3bc3fd775c65"
+          "sha256": "9c1dc5bf4ba78910604fe0491b2f5b565b7c8b88cf3ce0b672e3540ad7156ba2"
         },
         {
           "path": "mua2.toml",
           "source": "mua2.toml",
-          "sha256": "7abeeef4a175ca53f96b4ddf2b9044d96db25b027113d44fb63567f7d495e0fb"
+          "sha256": "c3486686ceed5523ad841fcfa7272b2ae25aa24dfe11e01299f1cfd775176300"
         },
         {
           "path": "deko3d_prepare.txt",
           "source": "deko3d_prepare.txt",
-          "sha256": "7b2fbce72fa1438f7b5fb85bd46fba88d7ac2795e22d33e1d5aeac1486ea5565"
+          "sha256": "a3023666a5a98f68620e85569953a3dfff8ada73944a1deeb60990f0321bd93d"
         },
         {
           "path": "README.md",
           "source": "README.md",
-          "sha256": "4d92e20bd06de56e84b56ed60697ad70d1abf07a4e386091f9788375a5bac438"
+          "sha256": "fa7c1e937e45a4e38a17ae77eac8609161128b283818274663486fda9e68abc9"
         },
         {
           "path": "LICENSES.txt",
@@ -3292,7 +3292,7 @@
         }
       ],
       "deko3d_glsl_sha256": "8576261b3c40303092e56e725fd2a76331ef2f9cafd92cbb19d942b205a2164c",
-      "deko3d_shaders_sha256": "e58d75189caca947ed0e9ee5af49cf9054c49c061454279422bc318415c3ba6b"
+      "deko3d_shaders_sha256": "2094165ceb8accbf7080d4cd11068ec4cb34c1b8302fffb0cdadc8af225c2a5d"
     }
   ],
   "shader_common_sha256": "4bf5e06bd007ffdb35843eaa76d2eb967cb5c2dd0c974b4d5a56a563e28b8fe5"

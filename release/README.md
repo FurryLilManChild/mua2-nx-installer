@@ -29,8 +29,12 @@ package from it on your own computer, in your browser, including the game's shad
 5. Or start it from the Homebrew Menu through title takeover (hold R while opening any installed game, then choose
    mua2-nx). Starting it from the Album gives the game too little memory.
 
-At the first start the game prepares its shaders ("Preparing shaders: N of M", a few seconds). The settings file is
+At every start the game prepares its shaders ("Preparing shaders: N of M", a few seconds). The settings file is
 `switch/mua2-nx/mua2.toml`.
+
+The game writes logs to `switch/mua2-nx/logs/` (one file per start, 1 to 2 MB each). Please include that folder when
+you report a problem. You can delete it any time. To turn logging off, set `log_level = "off"` and
+`log_file_writer = false` in `mua2.toml`.
 
 ## The port menu
 
@@ -60,6 +64,8 @@ Press (+) and (-) together in game to open it (or A+B+X+Y+L+R); (+) closes it. C
 - With the auto CPU boost off, the busiest fights (many enemies, fusions) can drop to the low 20s fps.
 - If the game crashes while boosted, the CPU or GPU can stay at the boosted clock until the next game starts or the
   console restarts (they never go above 1785 MHz and 768 MHz, clocks the Switch itself uses).
+- The sound can now and then crackle or turn choppy during busy action. It was seen once and has not come back;
+  if it happens to you, please send the `logs` folder and say roughly when it started.
 - A shader the recorded play never met is compiled the first time it appears: a short stutter, once.
 - Only a small part of the game has been played on this port so far: please report problems further in.
 
