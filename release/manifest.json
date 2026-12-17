@@ -7,7 +7,6 @@
       "nro": "mua2-nx.nro",
       "nro_sha256": "522357e943664cd0a99205e249ba364a09d2af36eb0cc99e80aed7e339679c12",
       "game_files": {
-        "achievements/names.toml": 10916,
         "build.xml": 220,
         "default.xex": 12664832,
         "movies/hd/eng/cpab_chemplant.bik": 28100872,
