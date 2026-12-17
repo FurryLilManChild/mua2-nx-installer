@@ -1,0 +1,24 @@
+{
+  "title": "Marvel: Ultimate Alliance 2",
+  "package": "mua2-nx",
+  "nro": "mua2-nx.nro",
+  "shaders": true,
+  "asis": [
+    "default\\.xex"
+  ],
+  "min_pack_size": 4096,
+  "lz4": [],
+  "skip": [
+    "\\$SystemUpdate/.*"
+  ],
+  "needs": [
+    "packages/generated/loosefiles\\.pak"
+  ],
+  "dlc": true,
+  "texts": {
+    "game": "Your Xbox 360 disc of Marvel: Ultimate Alliance 2 as an <code>.iso</code>, or the folder it was extracted to (with <code>default.xex</code>, <code>packages/</code>, <code>sounds/</code> and <code>movies/</code>).",
+    "settings": "The package carries the player's settings file, <code>mua2.toml</code>.",
+    "footer": "Marvel: Ultimate Alliance 2 is a trademark of its owners (Marvel, Activision). Not affiliated with or endorsed by Marvel, Activision, Microsoft or Nintendo.",
+    "dlc": "Optional: Marvel: Ultimate Alliance 2's downloadable content (the Juggernaut character and the More Awesome Characters pack), as the Xbox 360 packages you have (<code>LIVE</code> or <code>PIRS</code> files), or a folder of them. They are copied whole to <code>switch/mua2-nx/dlc/</code>, where the game reads them in place."
+  }
+}
